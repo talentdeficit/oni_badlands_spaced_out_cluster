@@ -8,7 +8,7 @@ clusterCategory: SpacedOutStyle
 startWorldIndex: 0
 numRings: 12
 worldPlacements:
-- world: expansion1::worlds/TerraMoonlet
+- world: worlds/BadlandsMoonlet
   buffer: 2
   locationType: StartWorld
   allowedRings:
